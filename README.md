@@ -7,4 +7,4 @@ O projeto permite que o usuário insira seu peso e altura e receba o valor do IM
 
 ## Link da aplicação 
 
-[https://grasiapbaader.github.io/calcularIMC/]
+https://grasiapbaader.github.io/calcularIMC/
